@@ -9,4 +9,4 @@ crate-type = ["cdylib"]
 
 [dependencies]
 vst = "0.3.0"
-rand = "0.8.5"
+rand = "0.8.6"
